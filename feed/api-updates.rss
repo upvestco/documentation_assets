@@ -4,7 +4,14 @@
     <title>Upvest API updates</title>
     <link>https://docs.upvest.co/news</link>
     <description>Updates of the API release notes</description>
-    <pubDate>Fri, 27 Nov 2026 11:00:00 +0000</pubDate>
+    <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <item>
+        <title>v1.179.0 makes the `postcode` field optional for specific countries in addresses</title>
+        <description>Operation models:</description>
+        <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+        <link>https://docs.upvest.co/news#version-11790-release</link>
+        <guid>https://docs.upvest.co/news#version-11790-release</guid>
+      </item>
       <item>
         <title>v1.178.0 adds new `transaction_category` values to the Transaction Fees API and new `cash_transaction_type` values to the Transactions API</title>
         <description>Operation models: TOL,BYOL,OMNIBUS</description>
