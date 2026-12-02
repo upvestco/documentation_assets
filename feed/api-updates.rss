@@ -3,7 +3,7 @@
   <channel>
     <title>Upvest API updates</title>
     <link>https://docs.upvest.co/news</link>
-    <description>Updates of the API release notes</description>
+    <description>Operation models: TOL,BYOL,OMNIBUS</description>
     <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
       <item>
         <title>v1.180.0 adds the `PENSION_DE_TRANSFER` and `TRANSFER` types for cash transaction references</title>
