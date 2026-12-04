@@ -4,7 +4,14 @@
     <title>Upvest API updates</title>
     <link>https://docs.upvest.co/news</link>
     <description>Updates of the API release notes</description>
-    <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
+      <item>
+        <title>v1.184.0 adds the `GENERAL_MEETING_NOTIFICATION` type and the `General Meeting Notification Events` webhook</title>
+        <description>Operation models: TOL,BYOL</description>
+        <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
+        <link>https://docs.upvest.co/news#version-11840-release</link>
+        <guid>https://docs.upvest.co/news#version-11840-release</guid>
+      </item>
       <item>
         <title>v1.183.0 adds the `decease_notice_date` field to user data change requests.</title>
         <description>Operation models: TOL,BYOL</description>
