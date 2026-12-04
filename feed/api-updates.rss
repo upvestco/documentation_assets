@@ -6,7 +6,7 @@
     <description>Updates of the API release notes</description>
     <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
       <item>
-        <title>v1.184.0 adds sftp_url to file metadata and makes signed_url optional</title>
+        <title>v1.184.0 adds sftp_url to file metadata.</title>
         <description>Operation models: TOL,BYOL,OMNIBUS</description>
         <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
         <link>https://docs.upvest.co/news#version-11840-release</link>
