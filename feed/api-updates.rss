@@ -6,7 +6,14 @@
     <description>Updates of the API release notes</description>
     <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
       <item>
-        <title>v1.184.0 adds sftp_url to file metadata.</title>
+        <title>v1.185.0 adds the `GENERAL_MEETING_NOTIFICATION` type and the `General Meeting Notification Events` webhook</title>
+        <description>Operation models: TOL,BYOL</description>
+        <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
+        <link>https://docs.upvest.co/news#version-11850-release</link>
+        <guid>https://docs.upvest.co/news#version-11850-release</guid>
+      </item>      
+      <item>
+        <title>v1.184.0 adds `sftp_url` to file metadata.</title>
         <description>Operation models: TOL,BYOL,OMNIBUS</description>
         <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
         <link>https://docs.upvest.co/news#version-11840-release</link>
