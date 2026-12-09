@@ -4,7 +4,14 @@
     <title>Upvest API updates</title>
     <link>https://docs.upvest.co/news</link>
     <description>Updates of the API release notes</description>
-    <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
+    <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+      <item>
+        <title>v1.187.0 adds AVD to the counterparty product options on German pension transfers</title>
+        <description>Operation models: TOL,BYOL,OMNIBUS</description>
+        <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+        <link>https://docs.upvest.co/news#version-11870-release</link>
+        <guid>https://docs.upvest.co/news#version-11870-release</guid>
+      </item>
       <item>
         <title>v1.186.0 removes the `PENSION_DE_CONTRIBUTION_GOVERNMENT_BONUS` value from the transaction category field</title>
         <description>Operation models: TOL,BYOL</description>
