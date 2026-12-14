@@ -4,7 +4,14 @@
     <title>Upvest API updates</title>
     <link>https://docs.upvest.co/news</link>
     <description>Updates of the API release notes</description>
-    <pubDate>Fri, 11 Dec 2026 11:00:00 +0000</pubDate>
+    <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+      <item>
+        <title>v1.189.0 adds validation responses and cancellation reasons for ineligible German pension account allocations.</title>
+        <description>Operation models: TOL,BYOL</description>
+        <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+        <link>https://docs.upvest.co/news#version-11890-release</link>
+        <guid>https://docs.upvest.co/news#version-11890-release</guid>
+      </item>
       <item>
         <title>v1.188.0 adds webhook event notifications for auto-investment executions.</title>
         <description>Operation models: TOL,BYOL</description>
