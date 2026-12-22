@@ -6,6 +6,13 @@
     <description>Updates of the API release notes</description>
     <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
       <item>
+        <title>v1.194.0 removes the `TRANSFER` type from transaction references</title>
+        <description>Operation models: TOL,BYOL,OMNIBUS</description>
+        <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+        <link>https://docs.upvest.co/news#version-11940-release</link>
+        <guid>https://docs.upvest.co/news#version-11940-release</guid>
+      </item>
+      <item>
         <title>v1.193.0 introduces the Cash Credits functionality aand adds the Cash Credits endpoints, the Cash Credit webhook events, and related transaction types.</title>
         <description>Operation models: TOL,BYOL,OMNIBUS</description>
         <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
